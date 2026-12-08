@@ -5,13 +5,15 @@
 .hero {
   padding: 6rem 0 4rem;
   text-align: center;
-  background-color: #000000;
+  background-color: #fafafa;
+  color: #0a0a0a;
 }
 
 .heroTitle {
   font-size: 4.5rem;
   letter-spacing: -0.03em;
   margin-bottom: 0.5rem;
+  color: #0a0a0a;
 }
 
 .heroSubtitle {
@@ -19,13 +21,14 @@
   font-weight: 300;
   letter-spacing: 0.35em;
   text-transform: uppercase;
-  color: var(--ifm-color-content-secondary);
+  color: #555555;
   margin-bottom: 1.5rem;
 }
 
 .heroLine {
   font-size: 1.15rem;
   margin-bottom: 2.5rem;
+  color: #262626;
 }
 
 .heroButtons {
@@ -33,6 +36,62 @@
   gap: 1rem;
   justify-content: center;
   flex-wrap: wrap;
+}
+
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.iconButton svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.heroButtonPrimary {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  border: 1px solid #0a0a0a;
+  border-radius: 8px;
+  padding: 0.8rem 1.6rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.heroButtonPrimary:hover {
+  background-color: #262626;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.heroButtonSecondary {
+  background-color: transparent;
+  color: #0a0a0a;
+  border: 1px solid #0a0a0a;
+  border-radius: 8px;
+  padding: 0.8rem 1.6rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.heroButtonSecondary:hover {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 0.75rem 0 1rem;
+}
+
+.badges img {
+  height: 20px;
+  display: block;
 }
 
 .section {

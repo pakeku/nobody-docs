@@ -94,7 +94,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: 'Built by Erick Pacheco. MIT where it applies.',
+      copyright: 'MIT',
     },
     prism: {
       theme: prismThemes.github,
