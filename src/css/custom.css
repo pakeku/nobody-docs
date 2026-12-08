@@ -1,0 +1,118 @@
+/**
+ * Nobody — Open Source.
+ *
+ * Theme matches the Nobody mobile app: true black, monochrome.
+ * Color is reserved for functional states only:
+ * green = success/tip, orange = warning, red = danger.
+ */
+
+/* Light mode: still monochrome, grays on white. */
+:root {
+  --ifm-color-primary: #404040;
+  --ifm-color-primary-dark: #333333;
+  --ifm-color-primary-darker: #262626;
+  --ifm-color-primary-darkest: #171717;
+  --ifm-color-primary-light: #525252;
+  --ifm-color-primary-lighter: #737373;
+  --ifm-color-primary-lightest: #a3a3a3;
+
+  --ifm-color-success: #22c55e;
+  --ifm-color-warning: #f59e0b;
+  --ifm-color-danger: #ef4444;
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode: the real theme. True black page, near-black surfaces. */
+[data-theme='dark'] {
+  --ifm-color-primary: #e5e5e5;
+  --ifm-color-primary-dark: #d4d4d4;
+  --ifm-color-primary-darker: #a3a3a3;
+  --ifm-color-primary-darkest: #737373;
+  --ifm-color-primary-light: #f5f5f5;
+  --ifm-color-primary-lighter: #ffffff;
+  --ifm-color-primary-lightest: #ffffff;
+
+  --ifm-color-success: #22c55e;
+  --ifm-color-warning: #f59e0b;
+  --ifm-color-danger: #ef4444;
+
+  --ifm-background-color: #000000;
+  --ifm-background-surface-color: #0a0a0a;
+  --ifm-navbar-background-color: #000000;
+  --ifm-footer-background-color: #0a0a0a;
+  --ifm-card-background-color: #0a0a0a;
+  --ifm-code-background: #111111;
+  --ifm-pre-background: #0a0a0a;
+  --ifm-toc-border-color: #262626;
+  --ifm-color-emphasis-100: #111111;
+  --ifm-color-emphasis-200: #1a1a1a;
+  --ifm-color-emphasis-300: #262626;
+  --ifm-color-emphasis-400: #404040;
+  --ifm-hr-border-color: #262626;
+  --ifm-table-border-color: #262626;
+  --ifm-blockquote-border-color: #404040;
+  --ifm-color-content: #f5f5f5;
+  --ifm-color-content-secondary: #a3a3a3;
+  --ifm-menu-color: #d4d4d4;
+  --ifm-menu-color-background-hover: #111111;
+  --ifm-menu-color-background-active: #111111;
+  --ifm-breadcrumb-item-background-active: #111111;
+  --ifm-pagination-nav-color-hover: #ffffff;
+
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme='dark'] body {
+  background-color: #000000;
+}
+
+/* Admonitions carry the functional colors, and only those. */
+.alert--success {
+  --ifm-alert-border-color: #22c55e;
+  --ifm-alert-background-color: rgba(34, 197, 94, 0.08);
+}
+
+.alert--warning {
+  --ifm-alert-border-color: #f59e0b;
+  --ifm-alert-background-color: rgba(245, 158, 11, 0.08);
+}
+
+.alert--danger {
+  --ifm-alert-border-color: #ef4444;
+  --ifm-alert-background-color: rgba(239, 68, 68, 0.08);
+}
+
+.alert--info,
+.alert--secondary {
+  --ifm-alert-border-color: #404040;
+}
+
+/* Navbar and footer stay black with hairline borders. */
+.navbar {
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  box-shadow: none;
+}
+
+.footer--dark {
+  --ifm-footer-background-color: #0a0a0a;
+  border-top: 1px solid #262626;
+}
+
+/* Buttons: monochrome by default. */
+.button--primary {
+  --ifm-button-background-color: #f5f5f5;
+  --ifm-button-border-color: #f5f5f5;
+  color: #000000;
+}
+
+.button--primary:hover {
+  --ifm-button-background-color: #ffffff;
+  --ifm-button-border-color: #ffffff;
+  color: #000000;
+}
+
+.button--secondary {
+  color: var(--ifm-color-content);
+}

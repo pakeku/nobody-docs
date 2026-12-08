@@ -1,0 +1,123 @@
+/**
+ * Landing page styles. Black and monochrome, like the app.
+ */
+
+.hero {
+  padding: 6rem 0 4rem;
+  text-align: center;
+  background-color: #000000;
+}
+
+.heroTitle {
+  font-size: 4.5rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.heroSubtitle {
+  font-size: 1.75rem;
+  font-weight: 300;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--ifm-color-content-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.heroLine {
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ifm-color-content-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.gemCard {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  background-color: var(--ifm-background-surface-color);
+  padding: 2.5rem;
+}
+
+.gemName {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.packageName {
+  margin-bottom: 1rem;
+}
+
+.packageName code {
+  background: none;
+  border: none;
+  color: var(--ifm-color-content-secondary);
+  padding: 0;
+}
+
+.card {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  background-color: var(--ifm-background-surface-color);
+  padding: 2rem;
+}
+
+.cardName {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.cardText {
+  max-width: 44rem;
+}
+
+.featureList {
+  margin: 1.5rem 0 2rem;
+  padding-left: 1.25rem;
+}
+
+.featureList li {
+  margin-bottom: 0.4rem;
+}
+
+.cardLinks {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.closing {
+  margin-top: 3rem;
+  text-align: center;
+  color: var(--ifm-color-content-secondary);
+}
+
+@media screen and (max-width: 768px) {
+  .heroTitle {
+    font-size: 3rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.25rem;
+  }
+
+  .gemCard {
+    padding: 1.5rem;
+  }
+}
