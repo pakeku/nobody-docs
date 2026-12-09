@@ -24,7 +24,7 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* Dark mode: the real theme. True black page, near-black surfaces. */
+/* Dark mode: true black page, near-black surfaces. */
 [data-theme='dark'] {
   --ifm-color-primary: #e5e5e5;
   --ifm-color-primary-dark: #d4d4d4;
@@ -100,19 +100,58 @@ html[data-theme='dark'] body {
   border-top: 1px solid #262626;
 }
 
-/* Buttons: monochrome by default. */
-.button--primary {
+/*
+ * Buttons: monochrome in BOTH themes, defined per theme with enough
+ * specificity to beat Infima's variant rules. (Infima derives the
+ * primary button from --ifm-color-primary, which is near-white in
+ * dark mode here — that painted white text on a near-white button.)
+ * Light theme: black button, white text.
+ * Dark theme: near-white button, black text.
+ */
+.button.button--primary {
+  --ifm-button-background-color: #171717;
+  --ifm-button-border-color: #171717;
+  color: #ffffff;
+}
+
+.button.button--primary:hover {
+  --ifm-button-background-color: #000000;
+  --ifm-button-border-color: #000000;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .button.button--primary {
   --ifm-button-background-color: #f5f5f5;
   --ifm-button-border-color: #f5f5f5;
   color: #000000;
 }
 
-.button--primary:hover {
+[data-theme='dark'] .button.button--primary:hover {
   --ifm-button-background-color: #ffffff;
   --ifm-button-border-color: #ffffff;
   color: #000000;
 }
 
-.button--secondary {
-  color: var(--ifm-color-content);
+.button.button--secondary {
+  --ifm-button-background-color: #e4e7eb;
+  --ifm-button-border-color: #e4e7eb;
+  color: #171717;
+}
+
+.button.button--secondary:hover {
+  --ifm-button-background-color: #d4d8dd;
+  --ifm-button-border-color: #d4d8dd;
+  color: #171717;
+}
+
+[data-theme='dark'] .button.button--secondary {
+  --ifm-button-background-color: #262626;
+  --ifm-button-border-color: #262626;
+  color: #f5f5f5;
+}
+
+[data-theme='dark'] .button.button--secondary:hover {
+  --ifm-button-background-color: #333333;
+  --ifm-button-border-color: #333333;
+  color: #f5f5f5;
 }
